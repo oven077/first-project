@@ -1,32 +1,32 @@
-# Automarshal system overview
+# Обзор системы Automarshal
 
-This repository now contains a concise technical summary of the Automarshal product family based on the vendor brochure published by Mallenom Systems:
+В репозиторий добавлено краткое техническое описание семейства продуктов Automarshal на основе рекламно-технической брошюры компании Mallenom Systems:
 
-- Source brochure: https://www.mallenom.ru/Docs/AM/Automarshal_Brochure.pdf
+- Источник: https://www.mallenom.ru/Docs/AM/Automarshal_Brochure.pdf
 
-## What Automarshal is
+## Что такое Automarshal
 
-Automarshal is an automatic vehicle access and monitoring platform built around license plate recognition. The brochure positions it as a system for:
+Automarshal — это платформа автоматизации транспортного доступа и мониторинга, построенная вокруг распознавания государственных регистрационных знаков. По материалам брошюры система предназначена для:
 
-- controlled entry and exit at gates and barriers
-- transport access lists and guest pass workflows
-- integration with access control, video surveillance, and parking systems
-- monitoring and reporting for parking, logistics, and residential sites
-- embedding number plate recognition into third-party products through SDK and service APIs
+- автоматизации въезда и выезда через КПП, ворота и шлагбаумы
+- ведения списков доступа транспорта и оформления гостевых пропусков
+- интеграции со СКУД, системами видеонаблюдения и парковочными решениями
+- мониторинга и отчетности для парковок, логистических и жилых объектов
+- встраивания распознавания номеров в сторонние продукты через SDK и сервисные API
 
-## Contents
+## Содержимое
 
-- [System overview](docs/system-overview.md)
+- [Обзор системы](docs/system-overview.md)
 
-## Key points from the brochure
+## Основные выводы по брошюре
 
-- Runs on Windows or Linux
-- Supports PostgreSQL for durable storage and fast access to event data
-- Offers a web client for remote monitoring and pass management
-- Can integrate with barriers, LED panels, card readers, GSM modules, and other external devices
-- Supports integrations with ACS, parking, car wash/service, and residential access systems
-- Includes SDK options for .NET, COM/OLE, HTTP-based service integration, and RabbitMQ-based event delivery
+- Поддерживаются Windows и Linux
+- Есть поддержка PostgreSQL для надежного хранения и быстрого доступа к событиям
+- Доступен web-клиент для удаленного мониторинга и управления пропусками
+- Возможна интеграция со шлагбаумами, LED-панелями, считывателями карт, GSM-модулями и другими внешними устройствами
+- Поддерживаются интеграции со СКУД, парковочными системами, ПО для автомоек и автосервисов, а также сервисами для жилых объектов
+- Для интеграции доступны варианты на базе .NET, COM/OLE, HTTP-сервиса и RabbitMQ
 
-## Note
+## Примечание
 
-The documentation in this repository is a distilled system-level summary created from the brochure. It is useful for orientation and architectural discussions, but it should not be treated as a substitute for vendor integration manuals or product datasheets.
+Документация в этом репозитории представляет собой сжатый системный конспект по брошюре. Ее удобно использовать для первичного ознакомления и архитектурного обсуждения, но она не заменяет официальные руководства по интеграции, API-описания и спецификации производителя.
